@@ -106,7 +106,7 @@
     <link rel="preconnect" href="https://fonts.googleapis.com">
     <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
     <link href="https://fonts.googleapis.com/css2?family=Barlow+Condensed:wght@500;600&family=Barlow:wght@400;500;600&family=Big+Shoulders+Display:wght@700;800&display=swap" rel="stylesheet">
-    <link href="style.css?v=4" rel="stylesheet">
+    <link href="style.css?v=5" rel="stylesheet">
 </head>
 <body>
     <a class="skip-link" href="#menu">Aller à la carte</a>
@@ -119,6 +119,7 @@
                 <li><a href="#picture" class="nav-link">Restaurant</a></li>
                 <li><a href="#review" class="nav-link">Avis</a></li>
                 <li><a href="#info" class="nav-link">Infos pratiques</a></li>
+                <li><a href="#reservation" class="nav-link">Réserver</a></li>
                 <li><a href="https://goorder.cc/1ek5y-0/creperie-louis-orgeval?pickup" class="nav-cta">Commander</a></li>
             </ul>
             <button class="menu-toggle" id="menuToggle" aria-label="Ouvrir le menu" aria-controls="navMenu" aria-expanded="false">
@@ -141,6 +142,7 @@
                     </p>
                     <div class="hero-actions">
                         <a href="https://goorder.cc/1ek5y-0/creperie-louis-orgeval?pickup" class="btn btn-light">Commander en ligne</a>
+                        <a href="#reservation" class="btn btn-outline">Réserver une table</a>
                         <a href="#menu" class="btn btn-outline">Voir la carte</a>
                     </div>
                 </div>
@@ -315,6 +317,25 @@
             </div>
         </section>
 
+        <section class="booking-section" id="reservation" aria-labelledby="reservation-title">
+            <div class="container">
+                <div class="section-head">
+                    <h2 class="section-title" id="reservation-title">Réserver une table</h2>
+                    <p class="section-subtitle">Choisissez le nombre de personnes, le jour et l'heure.</p>
+                </div>
+                <div class="booking-widget">
+                    <iframe
+                      data-booktable
+                      src="https://myreservation.cc/widget/1ek5y-0"
+                      title="Réserver une table"
+                      style="width: 100%; height: 700px; border: 0"
+                      loading="lazy"
+                      allow="clipboard-write"
+                    ></iframe>
+                </div>
+            </div>
+        </section>
+
         <section class="info-section" id="info" aria-labelledby="info-title">
             <div class="container">
                 <div class="section-head">
@@ -343,7 +364,8 @@
 
                     <div class="info-block">
                         <h3>Réservations</h3>
-                        <p>Réservation recommandée par ZenChef ou par e-mail.</p>
+                        <p>Réservation recommandée, en ligne ou par e-mail.</p>
+                        <p><a href="#reservation" class="text-link">Réserver une table en ligne</a></p>
                         <p><a href="mailto:creperielouis@gmail.com" class="text-link">creperielouis@gmail.com</a></p>
                     </div>
                 </div>
@@ -378,8 +400,7 @@
 
     <script src="script.js?v=2"></script>
 
-    <!-- Zenchef Widget SDK -->
-    <script>;(function (d, s, id) {const el = d.getElementsByTagName(s)[0]; if (d.getElementById(id) || el.parentNode == null) {return;} var js = d.createElement(s);  js.id = id; js.async = true; js.src = 'https://sdk.zenchef.com/v1/sdk.min.js';  el.parentNode.insertBefore(js, el); })(document, 'script', 'zenchef-sdk')</script>
-    <div class="zc-widget-config" data-restaurant="371065" data-open="2000"></div>
+    <!-- Booking widget -->
+    <script src="https://myreservation.cc/widget/v1.js" async></script>
 </body>
 </html>

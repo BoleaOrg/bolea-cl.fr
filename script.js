@@ -1,4 +1,4 @@
-// Smooth scrolling is handled in CSS (scroll-behavior + scroll-margin-top).
+// Smooth scrolling is handled in CSS (scroll-behavior + scroll-padding-top).
 
 const navbar = document.getElementById('navbar');
 const menuToggle = document.getElementById('menuToggle');
